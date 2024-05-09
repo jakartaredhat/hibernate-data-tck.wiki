@@ -7,7 +7,8 @@ Red Hat
 
 ### Implementation
 
-HIbernate 6.6.0.X
+HIbernate ORM 6.6.0.Alpha1
+https://hibernate.org/orm/releases/6.6/
 
 ### Specification
 
@@ -15,15 +16,18 @@ Jakarta Data 1.0
 
 ### Technology Compatibility Kit (TCK)
 
-Jakarta Data 1.0.0 TCK (TBD)
+Jakarta Data 1.0.0 TCK
+https://download.eclipse.org/ee4j/data/jakartaee11/staged/eftl/
 
 ### Technology Compatibility Kit (TCK) Validation
 
-TBD
+starksm@Scotts-Mac-Studio /tmp % shasum -a256 data-tck-1.0.0.zip 
+02dda1984b67f57bf6996942bea6b1234476e7d1a14bd5770f54f1264decaf35  data-tck-1.0.0.zip
 
 ### Technology Compatibility Kit (TCK) Results
 
 https://github.com/jakartaredhat/hibernate-data-tck/wiki/JD_100_TCK_Results
+
 
 ### Additional Specification Requirements
 
@@ -86,11 +90,13 @@ starksm@Scotts-Mac-Studio runner-web % mvn test
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  19.918 s
-[INFO] Finished at: 2024-04-18T17:41:38-05:00
+[INFO] Total time:  19.642 s
+[INFO] Finished at: 2024-05-09T15:49:44-05:00
 [INFO] ------------------------------------------------------------------------
 
 ```
+[Full SE 17 run log](https://github.com/jakartaredhat/hibernate-data-tck/files/15267590/se-17-run.txt)
+
 
 # Java SE 21 Results
 
@@ -127,7 +133,8 @@ starksm@Scotts-Mac-Studio runner-web % mvn test
 [INFO] ------------------------------------------------------------------------
 [INFO] BUILD SUCCESS
 [INFO] ------------------------------------------------------------------------
-[INFO] Total time:  20.998 s
-[INFO] Finished at: 2024-04-18T16:35:21-06:00
+[INFO] Total time:  20.408 s
+[INFO] Finished at: 2024-05-09T14:48:39-06:00
 [INFO] ------------------------------------------------------------------------
 ```
+[Full Java SE 21 run log](https://github.com/jakartaredhat/hibernate-data-tck/files/15267600/se-21-run.txt)
